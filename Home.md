@@ -7,3 +7,5 @@
 - https://github.com/protocolbuffers/protobuf/tree/master/java
 ### grpc api design guide
 - https://cloud.google.com/apis/design
+### REST api & gRPC
+- https://cloud.google.com/solutions/exposing-grpc-services-using-cloud-endpoints-pt1?hl=ko
